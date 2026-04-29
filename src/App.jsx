@@ -7,9 +7,9 @@ import reddit from './assets/reddit.png';
 import amazon from './assets/amazon.png';
 import discord from './assets/discord.png';
 import spotify from './assets/spotify.png';
-import user1 from './assets/user1.png'; // Viezh Robert uchun
-import user2 from './assets/user2.png'; // Yessica Christy uchun
-import user3 from './assets/user3.png'; // Kim Young Jou uchun
+import user1 from './assets/user1.png'; 
+import user2 from './assets/user2.png'; 
+import user3 from './assets/user3.png'; 
 import { FaUser, FaMapMarkerAlt, FaServer } from 'react-icons/fa';
 // Komponentlarni import qilish
 import Header from './components/header/Header';
@@ -18,7 +18,7 @@ import Stats from './components/stats/Stats';
 import Features from './components/features/Features';
 import Pricing from './components/pricing/Pricing';
 import GlobalNetwork from './components/global/GlobalNetwork';
-import Testimonials from './components/testimonials/Testimonials'; // Qo'shildi
+import Testimonials from './components/testimonials/Testimonials';
 import Subscribe from './components/subscribe/Subscribe';
 import Footer from './components/footer/Footer';
 
@@ -92,7 +92,7 @@ const testimonials_data = [
   {
     id: 1,
     name: "Viezh Robert",
-    img: user1, // Rasm qo'shildi
+    img: user1, 
     location: "Warsaw, Poland",
     rating: 4.5,
     comment: "“Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPN always the best”."
@@ -100,7 +100,7 @@ const testimonials_data = [
   {
     id: 2,
     name: "Yessica Christy",
-    img: user2, // Rasm qo'shildi
+    img: user2,
     location: "Shanxi, China",
     rating: 4.5,
     comment: "“I like it because I like to travel far and still can connect with high speed.”"
@@ -108,7 +108,7 @@ const testimonials_data = [
   {
     id: 3,
     name: "Kim Young Jou",
-    img: user3, // Rasm qo'shildi
+    img: user3,
     location: "Seoul, South Korea",
     rating: 4.5,
     comment: "“This is very unusual for my business that currently requires a virtual private network that has high security.”"
@@ -142,35 +142,21 @@ const App = () => {
       <Header logo={logo} navLink={nav_menu} nav_btns={btns} />
       
       <Hero content={hero_content} image={heroImg} />
-
-      {/* Statistika bo'limi */}
       <Stats items={stats_data} />
-
-      {/* Xususiyatlar bo'limi */}
       <Features 
         image={featuresImg} 
         title="We Provide Many Features You Can Use" 
         desc="You can explore the features that we provide with fun and have their own functions each feature."
         list={features_list}
       />
-
-      {/* Tarif rejalari */}
       <Pricing plans={pricing_plans} />
-
-      {/* Global tarmoq va Hamkorlar */}
       <GlobalNetwork 
         content={network_content} 
         map={mapImg} 
         logos={partner_logos} 
       />
-
-      {/* Mijozlar fikri */}
       <Testimonials items={testimonials_data} />
-
-      {/* Obuna bo'lish */}
       <Subscribe data={subscribe_data} />
-
-      {/* Footer */}
       <Footer logo={logo} menu={footer_menu} />
     </div>
   );

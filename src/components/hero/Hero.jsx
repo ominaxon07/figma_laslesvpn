@@ -1,10 +1,7 @@
 const Hero = ({ content, image }) => {
   return (
     <section className="max-w-[1200px] mx-auto px-4 py-10">
-      {/* md:flex-row - kompyuterda yonma-yon, flex-col-reverse - mobilda rasm tepada */}
       <div className="flex flex-col-reverse md:flex-row items-center justify-between gap-10">
-        
-        {/* Matn qismi */}
         <div className="w-full md:w-1/2 text-center md:text-left">
           <h1 className="text-[32px] md:text-[50px] font-medium text-[#0B132A] leading-tight mb-5">
             {content.title}
@@ -16,12 +13,9 @@ const Hero = ({ content, image }) => {
             {content.btnText}
           </button>
         </div>
-
-        {/* Rasm qismi */}
         <div className="w-full md:w-1/2">
           <img src={image} alt="Hero" className="w-full h-auto" />
         </div>
-
       </div>
     </section>
   );
